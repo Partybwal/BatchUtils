@@ -1,0 +1,365 @@
+<html lang="en" prefix="og: http://ogp.me/ns#" class=""><head><title>Regular Expressions Cheat Sheet by DaveChild - Download free from Cheatography - Cheatography.com: Cheat Sheets For Every Occasion</title>  <link href="https://media.cheatography.com/styles/styles.scss.css?v=19" rel="stylesheet">
+         </head><body class="page-cheatsheet style2 desktopSkin" style="--fsAncillary:var(--use);">    <div id="mobile_wrap_outer"><div id="mobile_wrap_inner"><div id="content" itemscope="" itemtype="http://schema.org/Course"><div id="content_inner"><div class="off">
+<span itemprop="provider" itemscope="" itemtype="http://schema.org/Organization">
+<span itemprop="name">Cheatography</span>
+<span itemprop="url">https://cheatography.com</span>
+</span></div><div id="pagetitle"><div itemscope="" itemtype="http://schema.org/BreadcrumbList"><h1 itemprop="itemListElement" itemscope="" itemtype="http://schema.org/ListItem">
+<span itemscope="" itemtype="http://schema.org/Thing" itemprop="item" itemid="https://cheatography.com/davechild/cheat-sheets/regular-expressions/">
+<span itemprop="name">Regular Expressions Cheat Sheet</span> <span class="subhead"> by  <span itemprop="author" itemscope="" itemtype="http://schema.org/Person"><span class="hover_wrap"><a href="http://www.cheatography.com/davechild/" class="user_hover" itemprop="url"><span itemprop="name">DaveChild</span></a></span></span></span></span><meta itemprop="position" content="4"></h1></div><style type="text/css">ol.breadcrumbs {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  ol.breadcrumbs li {
+    float: left;
+  }
+  ol.breadcrumbs li span.divider {
+    padding: 0 10px;
+    color: #999;
+  }
+  h1 {
+    clear: both;
+    margin-bottom: 0;
+  }</style><div class="clear"></div><p class="subdesc" itemprop="description">A quick reference guide for regular expressions (regex), including symbols, ranges, grouping, assertions and some sample patterns to get you started.</p><div class="clear"></div></div><div id="body_wide"><div id="body_wide_inner"><div id="body_wide_shadow">   <style type="text/css">#subsection_programming { display: none; }
+#subsection_software { display: none; }
+#subsection_business { display: none; }
+#subsection_education { display: none; }
+#subsection_home { display: none; }
+#subsection_games { display: none; }
+
+            h2, .sidebar_box h4 {
+                border-bottom: 3px solid #C10443;
+            }
+
+            .cheat_sheet_output_wrapper {
+                background: #C10443;
+                border-bottom: 3px solid #C10443;
+            }
+
+                .cheat_sheet_output_wrapper a, .cheat_sheet_output_wrapper a:visited, .cheat_sheet_output_wrapper a:focus, .cheat_sheet_output_wrapper a:link, .cheat_sheet_output_wrapper a:hover {
+                    color: #C10443;
+                    border-color: #C10443;
+                }
+
+                .cheat_sheet_output_wrapper .cheat_sheet_output_block tr.altrow td, .cheat_sheet_output_wrapper .cheat_sheet_note {
+                    background: #FBEFF3;
+                }
+
+                .cheat_sheet_output_wrapper .cheat_sheet_note {
+                    border-top: 3px solid #C10443;
+                }
+
+                .cheat_sheet_output_wrapper h3.cheat_sheet_output_title {
+                                            color: #FBEFF3;
+                                    }
+
+            /* Breaks */
+            .cheat_sheet_output_column_columnbreak, .cheat_sheet_output_column_pagebreak {
+                border-color: #eee;
+            }
+
+                .cheat_sheet_output_wrapper.cheat_sheet_output_column_columnbreak .cheat_sheet_output_block,
+                .cheat_sheet_output_wrapper.cheat_sheet_output_column_pagebreak .cheat_sheet_output_block {
+                    border-top: none;
+                }
+
+                .cheat_sheet_output_wrapper.cheat_sheet_output_column_columnbreak h3.cheat_sheet_output_title,
+                .cheat_sheet_output_wrapper.cheat_sheet_output_column_pagebreak h3.cheat_sheet_output_title {
+                    color: #999;
+                    background: #eee;
+                }
+
+            /* Buttons */
+            .button_add, .button_add:visited, .button_add:active, .button_add:hover, .draft_notice {
+                background-color: #C10443;
+                border: 1px solid #C10443;
+                color: #FBEFF3;
+            }
+
+                .button_add:hover {
+                    background-color: #FBEFF3;
+                    color: #C10443;
+                }
+
+            .download_menu {
+                background-color: #C10443;
+            }
+
+            #content #content_inner, #cs_menu {
+                border-top-color: #C10443;
+            }
+
+            #content #content_inner {
+                /*top: -3px;*/
+                border: none;
+            }
+
+            #menubar .inner {
+                border-top-color: #C10443;
+            }
+
+            .cheat_sheet_output_block div {
+                border-color: #C10443 !important;
+            }
+
+            .footer_popup {
+                background-color: #FBEFF3;
+                box-shadow: 0 0 3px #C10443;
+            }
+
+
+            /* style 2 */
+
+            .style2, .style2 #content #content_inner {
+                background: #FBEFF3;
+            }
+            .style2 #cs_menu .download_menu {
+                border-bottom: 2px solid #FBEFF3;
+            }
+            .style2 #tag_list a {
+                color: #C10443;
+                border-color: #C10443;
+            }
+            .style2 .cheat_sheet_output_wrapper .cheat_sheet_output_block tr td, .style2 .cheat_sheet_output_wrapper .cheat_sheet_note {
+                background: #FBEFF3;
+            }
+            .style2 .cheat_sheet_output_wrapper .cheat_sheet_output_block tr td {
+                border: 0px solid #C10443;
+            }
+            .style2 .cheat_sheet_output_wrapper .cheat_sheet_note {
+                border-top: 1px solid #FBEFF3;
+            }
+            .style2 .cheat_sheet_output_wrapper h3.cheat_sheet_output_title {
+                                    color: #C10443;
+                            }
+            .style2 .cheat_sheet_output_block div {
+                border-color: #FBEFF3 !important;
+            }
+
+
+            .style2 .cheat_sheet_output_wrapper h3.cheat_sheet_output_title {
+                padding: 6px 13px;
+            }
+            .style2 .cheat_sheet_output_wrapper {
+                border-bottom: none;
+                background: none;
+                margin-bottom: 25px;
+            }
+            #downloads {
+                background: none;
+                border-top: none;
+                border-bottom: none;
+            }
+            .style2 .commentblock {
+                background: none;
+                margin-bottom: 35px;
+            }
+            .style2 .commentblock .commenter {
+                background: none;
+            }
+            .style2 .commentblock .commentext {
+                background: #fff;
+                border-radius: 3px;
+                padding: 1em;
+                box-shadow: 1px 1px 3px rgba(0, 0, 0, 0.1);
+            }
+
+                .style2 .cheat_sheet_output_wrapper .cheat_sheet_output_block {
+                    padding: 5px;
+                    border-radius: 3px;
+                    background: #fff;
+                    box-shadow: 1px 1px 3px rgba(0, 0, 0, 0.1);
+                }
+
+                .style2 .cheat_sheet_output_wrapper .cheat_sheet_output_block tr.altrow td, .style2 .cheat_sheet_output_wrapper .cheat_sheet_note {
+                    background: #fff;
+                }</style><article><table border="0" cellspacing="0" width="100%" cellpadding="0" class="cheat_sheet_output"><tbody><tr><td width="32%" valign="top" class="cheat_sheet_output_sortable cheat_sheet_output_column_1"><section class="cheat_sheet_output_wrapper cheat_sheet_output_column_twocol" style="z-index: 30; page-break-inside: avoid;" id="block_160"><h3 class="cheat_sheet_output_title" id="title_5_160">Anchors</h3><div class="cheat_sheet_output_block" id="block_5_160"><table border="0" cellspacing="0" cellpadding="0" id="cheat_sheet_output_table" class="cheat_sheet_output_twocol"><tbody><tr class="altrow countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+"><div style="padding: 3px 8px;">^</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">Start of string, or start of line in multi-line pattern</div></td></tr><tr class="countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+"><div style="padding: 3px 8px;">\A</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">Start of string</div></td></tr><tr class="altrow countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+"><div style="padding: 3px 8px;">$</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">End of string, or end of line in multi-line pattern</div></td></tr><tr class="countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+"><div style="padding: 3px 8px;">\Z</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">End of string</div></td></tr><tr class="altrow countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+"><div style="padding: 3px 8px;">\b</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">Word boundary</div></td></tr><tr class="countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+"><div style="padding: 3px 8px;">\B</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">Not word boundary</div></td></tr><tr class="altrow countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+"><div style="padding: 3px 8px;">\&lt;</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">Start of word</div></td></tr><tr class="countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+"><div style="padding: 3px 8px;">\&gt;</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">End of word</div></td></tr></tbody></table></div>
+</section>
+<section class="cheat_sheet_output_wrapper cheat_sheet_output_column_twocol" style="z-index: 30; page-break-inside: avoid;" id="block_161"><h3 class="cheat_sheet_output_title" id="title_5_161">Character Classes</h3><div class="cheat_sheet_output_block" id="block_5_161"><table border="0" cellspacing="0" cellpadding="0" id="cheat_sheet_output_table" class="cheat_sheet_output_twocol"><tbody><tr class="altrow countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+"><div style="padding: 3px 8px;">\c</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">Control character</div></td></tr><tr class="countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+"><div style="padding: 3px 8px;">\s</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">White space</div></td></tr><tr class="altrow countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+"><div style="padding: 3px 8px;">\S</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">Not white space</div></td></tr><tr class="countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+"><div style="padding: 3px 8px;">\d</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">Digit</div></td></tr><tr class="altrow countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+"><div style="padding: 3px 8px;">\D</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">Not digit</div></td></tr><tr class="countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+"><div style="padding: 3px 8px;">\w</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">Word</div></td></tr><tr class="altrow countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+"><div style="padding: 3px 8px;">\W</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">Not word</div></td></tr><tr class="countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+"><div style="padding: 3px 8px;">\x</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">Hexade&shy;cimal digit</div></td></tr><tr class="altrow countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+"><div style="padding: 3px 8px;">\O</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">Octal digit</div></td></tr></tbody></table></div>
+</section>
+<section class="cheat_sheet_output_wrapper cheat_sheet_output_column_twocol" style="z-index: 30; page-break-inside: avoid;" id="block_162"><h3 class="cheat_sheet_output_title" id="title_5_162">POSIX</h3><div class="cheat_sheet_output_block" id="block_5_162"><table border="0" cellspacing="0" cellpadding="0" id="cheat_sheet_output_table" class="cheat_sheet_output_twocol"><tbody><tr class="altrow countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+white-space: nowrap                                 "><div style="padding: 3px 8px;">[:upper:]</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">Upper case letters</div></td></tr><tr class="countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+white-space: nowrap                                 "><div style="padding: 3px 8px;">[:lower:]</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">Lower case letters</div></td></tr><tr class="altrow countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+white-space: nowrap                                 "><div style="padding: 3px 8px;">[:alpha:]</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">All letters</div></td></tr><tr class="countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+white-space: nowrap                                 "><div style="padding: 3px 8px;">[:alnum:]</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">Digits and letters</div></td></tr><tr class="altrow countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+white-space: nowrap                                 "><div style="padding: 3px 8px;">[:digit:]</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">Digits</div></td></tr><tr class="countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+white-space: nowrap                                 "><div style="padding: 3px 8px;">[:xdigit:]</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">Hexade&shy;cimal digits</div></td></tr><tr class="altrow countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+white-space: nowrap                                 "><div style="padding: 3px 8px;">[:punct:]</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">Punctu&shy;ation</div></td></tr><tr class="countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+white-space: nowrap                                 "><div style="padding: 3px 8px;">[:blank:]</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">Space and tab</div></td></tr><tr class="altrow countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+white-space: nowrap                                 "><div style="padding: 3px 8px;">[:space:]</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">Blank characters</div></td></tr><tr class="countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+white-space: nowrap                                 "><div style="padding: 3px 8px;">[:cntrl:]</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">Control characters</div></td></tr><tr class="altrow countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+white-space: nowrap                                 "><div style="padding: 3px 8px;">[:graph:]</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">Printed characters</div></td></tr><tr class="countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+white-space: nowrap                                 "><div style="padding: 3px 8px;">[:print:]</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">Printed characters and spaces</div></td></tr><tr class="altrow countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+white-space: nowrap                                 "><div style="padding: 3px 8px;">[:word:]</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">Digits, letters and underscore</div></td></tr></tbody></table></div>
+</section>
+<section class="cheat_sheet_output_wrapper cheat_sheet_output_column_twocol" style="z-index: 30; page-break-inside: avoid;" id="block_163"><h3 class="cheat_sheet_output_title" id="title_5_163">Assertions</h3><div class="cheat_sheet_output_block" id="block_5_163"><table border="0" cellspacing="0" cellpadding="0" id="cheat_sheet_output_table" class="cheat_sheet_output_twocol"><tbody><tr class="altrow countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+"><div style="padding: 3px 8px;">?=</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">Lookahead assertion</div></td></tr><tr class="countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+"><div style="padding: 3px 8px;">?!</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">Negative lookahead</div></td></tr><tr class="altrow countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+"><div style="padding: 3px 8px;">?&lt;=</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">Lookbehind assertion</div></td></tr><tr class="countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+"><div style="padding: 3px 8px;">?!= or ?&lt;!</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">Negative lookbehind</div></td></tr><tr class="altrow countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+"><div style="padding: 3px 8px;">?&gt;</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">Once-only Subexp&shy;ression</div></td></tr><tr class="countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+"><div style="padding: 3px 8px;">?()</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">Condition [if then]</div></td></tr><tr class="altrow countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+"><div style="padding: 3px 8px;">?()|</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">Condition [if then else]</div></td></tr><tr class="countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+"><div style="padding: 3px 8px;">?#</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">Comment</div></td></tr></tbody></table></div>
+</section></td><td class="cheat_sheet_output_column_spacer" width="2%">&nbsp;</td><td width="32%" valign="top" class="cheat_sheet_output_sortable cheat_sheet_output_column_2"><section class="cheat_sheet_output_wrapper cheat_sheet_output_column_fourcol" style="z-index: 30; page-break-inside: avoid;" id="block_164"><h3 class="cheat_sheet_output_title" id="title_5_164">Quanti&shy;fiers</h3><div class="cheat_sheet_output_block" id="block_5_164"><table border="0" cellspacing="0" cellpadding="0" id="cheat_sheet_output_table" class="cheat_sheet_output_fourcol"><tbody><tr class="altrow countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+"><div style="padding: 3px 8px;">*</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">0 or more</div></td><td valign="top" class="cheat_sheet_output_cell_3" style="
+"><div style="padding: 3px 8px;">{3}</div></td><td valign="top" class="cheat_sheet_output_cell_4" style="
+"><div style="padding: 3px 8px;">Exactly 3</div></td></tr><tr class="countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+"><div style="padding: 3px 8px;">+</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">1 or more</div></td><td valign="top" class="cheat_sheet_output_cell_3" style="
+"><div style="padding: 3px 8px;">{3,}</div></td><td valign="top" class="cheat_sheet_output_cell_4" style="
+"><div style="padding: 3px 8px;">3 or more</div></td></tr><tr class="altrow countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+"><div style="padding: 3px 8px;">?</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">0 or 1</div></td><td valign="top" class="cheat_sheet_output_cell_3" style="
+"><div style="padding: 3px 8px;">{3,5}</div></td><td valign="top" class="cheat_sheet_output_cell_4" style="
+"><div style="padding: 3px 8px;">3, 4 or 5</div></td></tr></tbody></table><div class="cheat_sheet_note"><div style="padding: 3px 8px;">Add a ? to a quantifier to make it ungreedy.</div></div></div>
+</section><section class="cheat_sheet_output_wrapper cheat_sheet_output_column_twocol" style="z-index: 30; page-break-inside: avoid;" id="block_2316"><h3 class="cheat_sheet_output_title" id="title_5_2316">Escape Sequences</h3><div class="cheat_sheet_output_block" id="block_5_2316"><table border="0" cellspacing="0" cellpadding="0" id="cheat_sheet_output_table" class="cheat_sheet_output_twocol"><tbody><tr class="altrow countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+"><div style="padding: 3px 8px;">\</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">Escape following character</div></td></tr><tr class="countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+"><div style="padding: 3px 8px;">\Q</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">Begin literal sequence</div></td></tr><tr class="altrow countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+"><div style="padding: 3px 8px;">\E</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">End literal sequence</div></td></tr></tbody></table><div class="cheat_sheet_note"><div style="padding: 3px 8px;">"&shy;Esc&shy;api&shy;ng" is a way of treating characters which have a special meaning in regular expres&shy;sions literally, rather than as special charac&shy;ters.</div></div></div>
+</section>
+<section class="cheat_sheet_output_wrapper cheat_sheet_output_column_fourcol" style="z-index: 30; page-break-inside: avoid;" id="block_169"><h3 class="cheat_sheet_output_title" id="title_5_169">Common Metach&shy;ara&shy;cters</h3><div class="cheat_sheet_output_block" id="block_5_169"><table border="0" cellspacing="0" cellpadding="0" id="cheat_sheet_output_table" class="cheat_sheet_output_fourcol"><tbody><tr class="altrow countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+"><div style="padding: 3px 8px;">^</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">[</div></td><td valign="top" class="cheat_sheet_output_cell_3" style="
+"><div style="padding: 3px 8px;">.</div></td><td valign="top" class="cheat_sheet_output_cell_4" style="
+"><div style="padding: 3px 8px;">$</div></td></tr><tr class="countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+"><div style="padding: 3px 8px;">{</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">*</div></td><td valign="top" class="cheat_sheet_output_cell_3" style="
+"><div style="padding: 3px 8px;">(</div></td><td valign="top" class="cheat_sheet_output_cell_4" style="
+"><div style="padding: 3px 8px;">\</div></td></tr><tr class="altrow countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+"><div style="padding: 3px 8px;">+</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">)</div></td><td valign="top" class="cheat_sheet_output_cell_3" style="
+"><div style="padding: 3px 8px;">|</div></td><td valign="top" class="cheat_sheet_output_cell_4" style="
+"><div style="padding: 3px 8px;">?</div></td></tr><tr class="countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+"><div style="padding: 3px 8px;">&lt;</div></td><td valign="top" class="cheat_sheet_output_cell_2" colspan="3" style="
+"><div style="padding: 3px 8px;">&gt;</div></td></tr></tbody></table><div class="cheat_sheet_note"><div style="padding: 3px 8px;">The escape character is usually \</div></div></div>
+</section>
+<section class="cheat_sheet_output_wrapper cheat_sheet_output_column_twocol" style="z-index: 30; page-break-inside: avoid;" id="block_165"><h3 class="cheat_sheet_output_title" id="title_5_165">Special Characters</h3><div class="cheat_sheet_output_block" id="block_5_165"><table border="0" cellspacing="0" cellpadding="0" id="cheat_sheet_output_table" class="cheat_sheet_output_twocol"><tbody><tr class="altrow countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+"><div style="padding: 3px 8px;">\n</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">New line</div></td></tr><tr class="countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+"><div style="padding: 3px 8px;">\r</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">Carriage return</div></td></tr><tr class="altrow countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+"><div style="padding: 3px 8px;">\t</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">Tab</div></td></tr><tr class="countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+"><div style="padding: 3px 8px;">\v</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">Vertical tab</div></td></tr><tr class="altrow countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+"><div style="padding: 3px 8px;">\f</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">Form feed</div></td></tr><tr class="countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+"><div style="padding: 3px 8px;">\xxx</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">Octal character xxx</div></td></tr><tr class="altrow countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+"><div style="padding: 3px 8px;">\xhh</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">Hex character hh</div></td></tr></tbody></table></div>
+</section></td><td class="cheat_sheet_output_column_spacer" width="2%">&nbsp;</td><td width="32%" valign="top" class="cheat_sheet_output_sortable cheat_sheet_output_column_3"><section class="cheat_sheet_output_wrapper cheat_sheet_output_column_twocol" style="z-index: 30; page-break-inside: avoid;" id="block_166"><h3 class="cheat_sheet_output_title" id="title_5_166">Groups and Ranges</h3><div class="cheat_sheet_output_block" id="block_5_166"><table border="0" cellspacing="0" cellpadding="0" id="cheat_sheet_output_table" class="cheat_sheet_output_twocol"><tbody><tr class="altrow countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+"><div style="padding: 3px 8px;">.</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">Any character except new line (\n)</div></td></tr><tr class="countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+"><div style="padding: 3px 8px;">(a|b)</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">a or b</div></td></tr><tr class="altrow countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+"><div style="padding: 3px 8px;">(...)</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">Group</div></td></tr><tr class="countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+"><div style="padding: 3px 8px;">(?:...)</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">Passive (non-c&shy;apt&shy;uring) group</div></td></tr><tr class="altrow countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+"><div style="padding: 3px 8px;">[abc]</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">Range (a or b or c)</div></td></tr><tr class="countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+"><div style="padding: 3px 8px;">[^abc]</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">Not (a or b or c)</div></td></tr><tr class="altrow countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+"><div style="padding: 3px 8px;">[a-q]</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">Lower case letter from a to q</div></td></tr><tr class="countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+"><div style="padding: 3px 8px;">[A-Q]</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">Upper case letter from A to Q</div></td></tr><tr class="altrow countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+"><div style="padding: 3px 8px;">[0-7]</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">Digit from 0 to 7</div></td></tr><tr class="countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+"><div style="padding: 3px 8px;">\x</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">Group/&shy;sub&shy;pattern number "&shy;x"</div></td></tr></tbody></table><div class="cheat_sheet_note"><div style="padding: 3px 8px;">Ranges are inclusive.</div></div></div>
+</section>
+<section class="cheat_sheet_output_wrapper cheat_sheet_output_column_twocol" style="z-index: 30; page-break-inside: avoid;" id="block_167"><h3 class="cheat_sheet_output_title" id="title_5_167">Pattern Modifiers</h3><div class="cheat_sheet_output_block" id="block_5_167"><table border="0" cellspacing="0" cellpadding="0" id="cheat_sheet_output_table" class="cheat_sheet_output_twocol"><tbody><tr class="altrow countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+"><div style="padding: 3px 8px;">g</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">Global match</div></td></tr><tr class="countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+"><div style="padding: 3px 8px;">i&nbsp;*</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">Case-i&shy;nse&shy;nsitive</div></td></tr><tr class="altrow countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+"><div style="padding: 3px 8px;">m&nbsp;*</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">Multiple lines</div></td></tr><tr class="countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+"><div style="padding: 3px 8px;">s&nbsp;*</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">Treat string as single line</div></td></tr><tr class="altrow countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+"><div style="padding: 3px 8px;">x&nbsp;*</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">Allow comments and whitespace in pattern</div></td></tr><tr class="countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+"><div style="padding: 3px 8px;">e&nbsp;*</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">Evaluate replac&shy;ement</div></td></tr><tr class="altrow countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+"><div style="padding: 3px 8px;">U&nbsp;*</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">Ungreedy pattern</div></td></tr></tbody></table><div class="cheat_sheet_note"><div style="padding: 3px 8px;">* PCRE modifier</div></div></div>
+</section>
+<section class="cheat_sheet_output_wrapper cheat_sheet_output_column_twocol" style="z-index: 30; page-break-inside: avoid;" id="block_168"><h3 class="cheat_sheet_output_title" id="title_5_168">String Replac&shy;ement</h3><div class="cheat_sheet_output_block" id="block_5_168"><table border="0" cellspacing="0" cellpadding="0" id="cheat_sheet_output_table" class="cheat_sheet_output_twocol"><tbody><tr class="altrow countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+"><div style="padding: 3px 8px;">$n</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">nth non-pa&shy;ssive group</div></td></tr><tr class="countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+"><div style="padding: 3px 8px;">$2</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">"&shy;xyz&shy;" in /^(abc&shy;(xy&shy;z))$/</div></td></tr><tr class="altrow countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+"><div style="padding: 3px 8px;">$1</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">"&shy;xyz&shy;" in /^(?:a&shy;bc)&shy;(xyz)$/</div></td></tr><tr class="countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+"><div style="padding: 3px 8px;">$`</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">Before matched string</div></td></tr><tr class="altrow countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+"><div style="padding: 3px 8px;">$'</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">After matched string</div></td></tr><tr class="countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+"><div style="padding: 3px 8px;">$+</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">Last matched string</div></td></tr><tr class="altrow countrow"><td valign="top" class="cheat_sheet_output_cell_1" style="
+"><div style="padding: 3px 8px;">$&amp;</div></td><td valign="top" class="cheat_sheet_output_cell_2" style="
+"><div style="padding: 3px 8px;">Entire matched string</div></td></tr></tbody></table><div class="cheat_sheet_note"><div style="padding: 3px 8px;">Some regex implem&shy;ent&shy;ations use \ instead of $.</div></div></div>
+</section></td></tr></tbody></table>
+</article></div></div></div></div></div></div></div>                </body></html>
