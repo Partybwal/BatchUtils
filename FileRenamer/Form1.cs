@@ -130,7 +130,14 @@ $n nth group";
 					else
 						newName = oldName.Replace(textBox3.Text, textBox4.Text);
 					if (!checkBox2.Checked && newName != oldName)
+					{
+						//Check that there isn't already a file called newName
+						int x = 1;
+						string newNameBefore = newName;
+						while (File.Exists(newName))
+							newName = newNameBefore.Substring(0, newNameBefore.Length - file.Extension.Length) + "_" + (x++) + file.Extension;
 						file.MoveTo(newName);
+					}
 					if (newName != oldName)
 					{
 						worker.ReportProgress((i * 100) / num, oldName + " => " + newName + Environment.NewLine);
